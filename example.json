@@ -1,0 +1,17 @@
+{
+  "start": "shop",
+  "flows": [
+    [
+      "shop",
+      "billing"
+    ],
+    [
+      "billing",
+      "archive"
+    ],
+    [
+      "archive",
+      "shop"
+    ]
+  ]
+}
